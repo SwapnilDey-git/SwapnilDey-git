@@ -1058,8 +1058,8 @@
     },
     {
       "date": "2026-12-16",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2025-12-18",
@@ -1843,14 +1843,14 @@
     }
   ],
   "stats": {
-    "total_last_year": 311,
-    "current_streak": 0,
+    "total_last_year": 312,
+    "current_streak": 2,
     "longest_streak": 137,
     "best_day": {
       "date": "2026-12-05",
       "level": 4,
       "count": 18
     },
-    "generated_at": "2026-12-16T02:27:41.589568"
+    "generated_at": "2026-12-16T17:23:31.616376"
   }
 }
